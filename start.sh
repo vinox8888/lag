@@ -1,3 +1,5 @@
 #!/bin/bash
-pip install -r requirements.txt
-python newfile.py
+
+python -m pip install -r requirements.txt
+
+python app.py
